@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying synthetic dataset, please cite this repository."
+title: "Physics-Guided Shear-Wave Velocity Inversion for Complex Slopes"
+type: software
+version: 1.0.0
+date-released: 2026-12-22
+authors:
+  - family-names: Lin
+    given-names: Hanjie
+    email: 15730552177@163.com
+    affiliation: "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection, Chengdu University of Technology, Chengdu 610059, China"
+  - family-names: Wang
+    given-names: Dongpo
+    affiliation: "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection, Chengdu University of Technology, Chengdu 610059, China"
+  - family-names: Pang
+    given-names: Jingyin
+    affiliation: "School of Geophysics, Chengdu University of Technology, Chengdu 610059, China"
+  - family-names: Yan
+    given-names: Shuaixing
+    affiliation: "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection, Chengdu University of Technology, Chengdu 610059, China"
+  - family-names: Zhang
+    given-names: Junhui
+    affiliation: "National Engineering Research Center of Highway Maintenance Technology, Changsha University of Science & Technology, Changsha 410114, China"
+  - family-names: Fan
+    given-names: Xuanmei
+    affiliation: "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection, Chengdu University of Technology, Chengdu 610059, China"
+  - family-names: Xu
+    given-names: Qiang
+    affiliation: "State Key Laboratory of Geohazard Prevention and Geoenvironment Protection, Chengdu University of Technology, Chengdu 610059, China"
+repository-code: "https://github.com/linhehe1111/physics-guided-slope-vs-inversion"
+url: "https://github.com/linhehe1111/physics-guided-slope-vs-inversion/releases/tag/v1.0.0"
+license: MIT
+keywords:
+  - shear-wave velocity inversion
+  - physics-guided deep learning
+  - slope engineering
+  - ambient noise
+  - U-Net

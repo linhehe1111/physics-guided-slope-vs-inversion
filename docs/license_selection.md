@@ -1,8 +1,8 @@
 # License record
 
 The source code is distributed under the MIT License. The complete license text
-is stored in `LICENSE`, and the software-license field in
-`CITATION.cff.template` is `MIT`.
+is stored in `LICENSE`, and the software-license field in `CITATION.cff` is
+`MIT`.
 
 The released synthetic training, validation, and test datasets are distributed
 under the Creative Commons Attribution 4.0 International License (CC BY 4.0).

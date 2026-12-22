@@ -6,13 +6,13 @@ License (CC BY 4.0):
 
 https://creativecommons.org/licenses/by/4.0/
 
-Copyright (c) 2026 linhehe1111.
+Copyright (c) 2026 Hanjie Lin and contributors.
 
 When reusing the dataset, provide appropriate credit, identify the dataset and
 version, link to the license, and indicate whether changes were made. A
 recommended attribution is:
 
-> Synthetic slope Vs inversion dataset, version 1.0.0, linhehe1111,
+> Synthetic slope Vs inversion dataset, version 1.0.0, Hanjie Lin et al.,
 > https://github.com/linhehe1111/physics-guided-slope-vs-inversion,
 > licensed under CC BY 4.0.
 

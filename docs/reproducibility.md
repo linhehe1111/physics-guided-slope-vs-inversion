@@ -20,8 +20,8 @@
 
 ## Remaining release checks
 
-Before publication, complete the final author and article metadata in
-`CITATION.cff.template`, record the release commit, and confirm that the draft
-GitHub Release contains the three fixed data subsets, metadata archive, and
-matching SHA-256 checksum file.
+Before a future versioned release, update `CITATION.cff` if publication details
+or ORCID identifiers become available, record the release commit, and confirm
+that the GitHub Release contains the three fixed data subsets, metadata archive,
+and matching SHA-256 checksum file.
 

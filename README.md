@@ -146,7 +146,9 @@ forward test have both passed. Further instructions are provided in
 
 The source code is licensed under the MIT License; see `LICENSE`. The released
 synthetic dataset is licensed separately under the Creative Commons Attribution
-4.0 International License (CC BY 4.0); see `DATA_LICENSE.md`. Bibliographic
-details for the associated article can be added to `CITATION.cff.template` when
-the author list, journal, and DOI are finalized.
+4.0 International License (CC BY 4.0); see `DATA_LICENSE.md`. Citation metadata
+for the software and its contributors are provided in `CITATION.cff`. The
+associated manuscript, *Physics-Guided Imaging of Laterally Heterogeneous Slope
+Structures Using Multi-Frequency Ambient-Noise*, has not yet been published;
+therefore, no journal or DOI is claimed here.
 
