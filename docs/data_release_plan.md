@@ -2,11 +2,10 @@
 
 ## Recommended repositories
 
-Use GitHub for source code, small configuration files, manifests, and interface
-examples. Use a versioned research-data archive such as Zenodo for synthetic
-train/validation/test arrays, pretrained weights, and large synthetic results.
-No Sanjiacun field observations are included. Link the GitHub release and data
-DOI in both directions.
+Use GitHub for source code, configuration files, manifests, interface examples,
+and versioned Release assets. The synthetic train/validation/test arrays are
+distributed as separate assets in release `v1.0.0`; no external data repository
+or DOI is required. No Sanjiacun field observations are included.
 
 ## Release order
 
@@ -17,19 +16,18 @@ DOI in both directions.
 4. Verify file counts, shapes, units, split disjointness, and SHA-256 checksums.
 5. Confirm that no field records, station CSV files, precise coordinates, or
    processed field derivatives are present.
-6. Upload the synthetic datasets to the data archive.
-7. Insert the archive DOI and checksums into the GitHub documentation.
+6. Upload the synthetic dataset archives to the draft GitHub Release.
+7. Insert the release URL and checksums into the GitHub documentation.
 8. Create the public GitHub repository and publish a matching `v1.0.0` release.
 
 ## What to release where
 
 - **GitHub:** source code, configuration files, split manifests, checksums,
   metadata templates, and one small synthetic example.
-- **Versioned data archive (recommended: Zenodo):** the complete synthetic
-  training, validation, and test sets, trained weights, and large synthetic
-  derived results.
-- **GitHub release notes and README:** the archive DOI, archive version, exact
-  Git commit, and SHA-256 checksums.
+- **GitHub Release assets:** the complete synthetic training, validation, and
+  test sets, metadata package, and SHA-256 checksum file.
+- **GitHub release notes and README:** the dataset version, exact Git commit,
+  license, and SHA-256 checksum instructions.
 
 Do not upload the complete datasets before the generation pipeline has passed a
 clean-environment rerun. Otherwise, a later correction to the generator or the

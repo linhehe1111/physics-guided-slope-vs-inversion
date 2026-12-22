@@ -129,10 +129,10 @@ channels are constructed during training and inference. See
 
 ## Data and pretrained weights
 
-Large synthetic datasets should be archived in a versioned research-data
-repository such as Zenodo rather than committed to Git history. The GitHub
-release and data archive should share a version identifier, checksums, and a
-permanent DOI. Sanjiacun field observations are explicitly excluded. See
+The versioned synthetic training, validation, and test datasets are distributed
+as GitHub Release assets rather than committed to Git history. Release `v1.0.0`
+contains separate archives for the three fixed subsets, dataset metadata, and
+SHA-256 checksums. Sanjiacun field observations are explicitly excluded. See
 `docs/data_release_plan.md`.
 
 ## Reproducibility
@@ -144,7 +144,9 @@ forward test have both passed. Further instructions are provided in
 
 ## Citation and license
 
-The final `CITATION.cff` and `LICENSE` files will be added after author,
-affiliation, ORCID, repository URL, and institutional licensing information are
-confirmed. Do not publish the repository before these files are finalized.
+The source code is licensed under the MIT License; see `LICENSE`. The released
+synthetic dataset is licensed separately under the Creative Commons Attribution
+4.0 International License (CC BY 4.0); see `DATA_LICENSE.md`. Bibliographic
+details for the associated article can be added to `CITATION.cff.template` when
+the author list, journal, and DOI are finalized.
 

@@ -20,7 +20,8 @@
 
 ## Remaining release checks
 
-The dataset-generation, finite-difference, feature-extraction, and split
-manifest pipeline must be refactored and rerun from a clean directory. Dataset
-checksums, licenses, and data-archive DOIs must be finalized before publication.
+Before publication, complete the final author and article metadata in
+`CITATION.cff.template`, record the release commit, and confirm that the draft
+GitHub Release contains the three fixed data subsets, metadata archive, and
+matching SHA-256 checksum file.
 

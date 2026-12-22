@@ -31,13 +31,14 @@ transparency and can be applied by authorized users to their own data.
 4. Run `scripts/create_release_manifest.py` on the final archive directory.
 5. Place the generated CSV and JSON beside the dataset metadata.
 6. Inspect the archive manually for excluded field files and private paths.
-7. Choose and record the data license.
-8. Upload the archive to Zenodo and reserve or publish its DOI.
+7. Confirm that the data license is recorded as CC BY 4.0.
+8. Upload the three archives, metadata package, and checksum file to the draft
+   GitHub Release.
 
 ## Before creating the GitHub release
 
-1. Add the selected source-code `LICENSE`.
+1. Confirm that the MIT source-code `LICENSE` is present.
 2. Complete the citation metadata with real author and repository information.
-3. Insert the Zenodo DOI and archive version into `README.md`.
+3. Insert the GitHub Release version and dataset license into `README.md`.
 4. Record the exact Git commit in the dataset metadata.
 5. Create a `v1.0.0` Git tag matching the data archive version.

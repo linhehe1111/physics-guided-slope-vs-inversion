@@ -8,6 +8,7 @@ Thumbs.db
 # Research data and generated artifacts
 data/*
 !data/README.md
+!data/synthetic_dataset_metadata.template.yaml
 checkpoints/*
 !checkpoints/README.md
 outputs/

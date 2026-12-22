@@ -1,17 +1,15 @@
-# License selection required
+# License record
 
-A final `LICENSE` file has not been created because the copyright holder and
-institutional release conditions must be confirmed by the authors.
+The source code is distributed under the MIT License. The complete license text
+is stored in `LICENSE`, and the software-license field in
+`CITATION.cff.template` is `MIT`.
 
-Common source-code choices include BSD-3-Clause, MIT, and Apache-2.0. Dataset
-licensing is separate; common research-data choices include CC BY 4.0 and CC0
-1.0. Do not select a license solely from this list. Confirm the journal policy,
-funding requirements, institutional ownership, third-party code obligations,
-and coauthor approval first.
+The released synthetic training, validation, and test datasets are distributed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+The attribution requirements and recommended citation statement are recorded in
+`DATA_LICENSE.md`.
 
-After selection:
-
-1. add the complete official license text as `LICENSE`;
-2. replace the license placeholder in `CITATION.cff.template`;
-3. rename the completed file to `CITATION.cff`;
-4. record the dataset license in the Zenodo metadata template.
+These licenses do not apply to Sanjiacun field observations or their processed
+derivatives, which are not included in the public repository or data release.
+Authors should still confirm institutional ownership, third-party obligations,
+and coauthor approval before making the repository public.

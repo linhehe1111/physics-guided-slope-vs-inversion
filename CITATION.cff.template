@@ -9,9 +9,9 @@ authors:
     given-names: "REPLACE_WITH_GIVEN_NAME"
     affiliation: "REPLACE_WITH_AFFILIATION"
     orcid: "REPLACE_WITH_ORCID_IF_AVAILABLE"
-repository-code: "REPLACE_WITH_GITHUB_URL"
-url: "REPLACE_WITH_GITHUB_RELEASE_URL"
-license: "REPLACE_WITH_SOURCE_CODE_LICENSE"
+repository-code: "https://github.com/linhehe1111/physics-guided-slope-vs-inversion"
+url: "https://github.com/linhehe1111/physics-guided-slope-vs-inversion/releases/tag/v1.0.0"
+license: "MIT"
 preferred-citation:
   type: article
   title: "REPLACE_WITH_ARTICLE_TITLE"

@@ -1,0 +1,40 @@
+title: "Synthetic slope Vs inversion dataset"
+version: "1.0.0"
+creators:
+  - name: "REPLACE_WITH_AUTHOR_NAME"
+    affiliation: "REPLACE_WITH_AFFILIATION"
+    orcid: "REPLACE_WITH_ORCID_IF_AVAILABLE"
+description: >-
+  Synthetic borehole-constrained two-dimensional shear-wave velocity models,
+  deterministic elastic-wave records, extracted 7 x 7 x 40 input features,
+  and fixed train/validation/test subsets for physics-guided slope inversion.
+license: "CC-BY-4.0"
+related_publication:
+  doi: "REPLACE_AFTER_PUBLICATION_OR_LEAVE_EMPTY"
+related_code:
+  repository: "REPLACE_WITH_GITHUB_URL"
+  git_commit: "REPLACE_WITH_RELEASE_COMMIT"
+  release_tag: "v1.0.0"
+contents:
+  training_models: 1400
+  validation_models: 400
+  test_models: 200
+  background_only_models: 1000
+  weak_layer_models: 1000
+  field_observations_included: false
+arrays:
+  feature_shape: [7, 7, 40]
+  velocity_model_shape: [140, 280]
+  velocity_unit: "m/s"
+  coordinate_unit: "m"
+provenance:
+  random_seed: 42
+  geological_generator: "pipeline/generate_geological_models.py"
+  forward_modeler: "pipeline/simulate_active_source.py"
+  feature_extractor: "pipeline/extract_features.py"
+  split_builder: "pipeline/split_dataset.py"
+checksums:
+  manifest: "release_manifest.csv"
+notes:
+  - "No Sanjiacun field seismic observations or station CSV files are included."
+  - "The field-processing source code is supplied for methodological transparency only."
