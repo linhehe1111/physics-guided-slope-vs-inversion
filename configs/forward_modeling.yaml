@@ -1,0 +1,48 @@
+solver:
+  equation: 2D isotropic elastic velocity-stress system
+  spatial_difference_order: 4
+  time_accuracy_order: 2
+  internal_time_step_s: 0.00015
+  record_length_s: 4.0
+  output_interval_s: 0.001
+  backend: torch
+  dtype: float32
+
+grid:
+  nx: 280
+  nz: 140
+  dx_m: 1.0
+  dz_m: 1.0
+
+material:
+  vp_vs_ratio: 1.73
+  density_relation: "rho_kg_m3 = 1000 * 1.74 * (Vp_km_s ** 0.25)"
+  air_velocity_m_s: 0.0
+  air_density_placeholder_kg_m3: 1.0
+
+boundary:
+  type: multi_axial_pml
+  pml_layer_cells: 20
+  target_reflection: 0.0001
+  multi_axial_coupling: 0.20
+  applied_sides: [left, right, bottom]
+  top: topographic_free_surface_with_zeroed_air_cells
+
+acquisition:
+  source_mode: all_receiver_locations
+  source_wavelet: ricker
+  source_frequencies_hz: [4, 6, 8, 10, 12, 15]
+  source_center_time_s: 1.0
+  source_amplitude: 1.0
+  source_depth_below_surface_m: 1.0
+  receiver_depth_below_surface_m: 1.0
+  reference_source_x_m: 30.0
+  receiver_offsets_m: [0.0, 64.78534, 90.91769, 114.66693, 142.19681, 174.38199, 191.34532]
+  source_force_direction: vertical
+
+attenuation:
+  enabled_for_primary_dataset: false
+  optional_model: generalized_standard_linear_solid
+  mechanisms: 3
+  frequency_band_hz: [1.0, 20.0]
+  reference_frequency_hz: 10.0

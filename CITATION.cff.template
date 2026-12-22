@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated article and this software release."
+title: "Physics-Guided Shear-Wave Velocity Inversion for Complex Slopes"
+type: software
+version: "1.0.0"
+date-released: "REPLACE_WITH_YYYY-MM-DD"
+authors:
+  - family-names: "REPLACE_WITH_FAMILY_NAME"
+    given-names: "REPLACE_WITH_GIVEN_NAME"
+    affiliation: "REPLACE_WITH_AFFILIATION"
+    orcid: "REPLACE_WITH_ORCID_IF_AVAILABLE"
+repository-code: "REPLACE_WITH_GITHUB_URL"
+url: "REPLACE_WITH_GITHUB_RELEASE_URL"
+license: "REPLACE_WITH_SOURCE_CODE_LICENSE"
+preferred-citation:
+  type: article
+  title: "REPLACE_WITH_ARTICLE_TITLE"
+  authors:
+    - family-names: "REPLACE_WITH_FAMILY_NAME"
+      given-names: "REPLACE_WITH_GIVEN_NAME"
+  journal: "REPLACE_WITH_JOURNAL"
+  year: "REPLACE_WITH_PUBLICATION_YEAR"
+  doi: "REPLACE_WITH_ARTICLE_DOI_IF_AVAILABLE"

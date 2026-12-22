@@ -1,0 +1,67 @@
+# Code-verified configuration used by the teacher-fixed Proposed method.
+model:
+  output_nz: 140
+  output_nx: 280
+  dropout: 0.18
+  maximum_log_correction: 0.02
+  travel_time_scale_s: 2.5
+
+training:
+  epochs: 180
+  batch_size: 2
+  learning_rate: 0.0002
+  post_pretrain_learning_rate: 0.00005
+  weight_decay: 0.0001
+  lr_patience: 25
+  early_stopping_patience: 60
+  seed: 42
+  supervised_pretrain_epochs: 60
+  checkpoint_min_epoch: 60
+  local_refinement_start_epoch: 60
+  freeze_teacher_after_pretrain: true
+  reset_scheduler_after_pretrain: true
+  save_pretrain_checkpoint: true
+  validation_monitor: vs_multiobjective
+  validation_rmse_weight: 0.25
+  validation_anomaly_weight: 0.05
+  validation_edge_weight: 0.025
+
+supervised_losses:
+  enhanced_loss: true
+  gradient_weight: 0.25
+  anomaly_weight: 2.5
+  laplacian_weight: 0.15
+  multiscale_weight: 0.5
+  background_weight: 0.5
+  anomaly_branch_weight: 3.0
+  edge_weight: 0.0
+
+physics:
+  physics_weight: 0.0
+  receiver_time_weight: 2.5
+  source_time_weight: 0.2
+  eikonal_weight: 0.0035
+  eikonal_residual_weight: 0.3
+  eikonal_use_depth_kernel: true
+  eikonal_depth_fraction: 0.5
+  physics_warmup_epochs: 20
+  physics_background_only: false
+  physics_background_strict: true
+  physics_background_smoothing_kernel: 11
+  physics_edge_from_target: false
+  physics_edge_exclusion_threshold_mps: 75.0
+  physics_edge_exclusion_radius: 2
+  phase_weight: 0.001
+  phase_start_epoch: 61
+  phase_warmup_epochs: 15
+  phase_sign: -1.0
+  phase_pair_weights: "1.0,0.8,0.25,0.05,0.0"
+
+distillation:
+  distillation_weight: 0.10
+  boundary_distillation_weight: 0.10
+  anomaly_distillation_weight: 0.0
+  distillation_edge_threshold_mps: 75.0
+  train_teacher_from_scratch: true
+  teacher_supervision_weight: 1.0
+

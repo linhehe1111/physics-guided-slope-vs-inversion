@@ -1,0 +1,53 @@
+input:
+  station_count: 7
+  sampling_rate_hz: 1000
+  component: vertical
+  duration_h: 24
+  station_ids: [15, 16, 17, 18, 19, 20, 21]
+
+preprocessing:
+  demean: true
+  linear_detrend: true
+  bandpass_hz: [1.0, 20.0]
+  butterworth_order: 4
+  zero_phase_filter: true
+  running_absolute_mean_window_s: 10.0
+  spectral_whitening: phase_only
+  whitening_band_hz: [1.0, 20.0]
+  whitening_edge_taper_hz: 0.5
+
+windowing:
+  window_length_s: 60.0
+  overlap_fraction: 0.0
+  tukey_alpha: 0.05
+  candidate_windows: 1440
+
+quality_control:
+  statistic: joint_station_pre_normalization_rms
+  rejection_factor_above_median: 6.0
+  accepted_windows: 1345
+  rejected_windows: 95
+
+correlation:
+  virtual_source_mode: all
+  maximum_lag_s: 3.0
+  lag_sample_count: 6001
+  stack: arithmetic_mean_of_accepted_windows
+  zero_lag_mute_s: 0.0
+  elevation_static_correction: none
+
+geometry:
+  distance_dimension: 3d
+  receiver_offsets_m: [0.0, 64.78534, 90.91769, 114.66693, 142.19681, 174.38199, 191.34532]
+
+feature_extraction:
+  center_frequencies_hz: [4, 6, 8, 10, 12, 15]
+  band_edges_hz: [[3, 5], [5, 7], [7, 9], [9, 11], [11, 13], [14, 16]]
+  filter_order: 4
+  minimum_velocity_m_s: 80.0
+  maximum_velocity_m_s: 1200.0
+  minimum_snr: 3.0
+  zero_lag_exclusion_s: 0.03
+  arrival_guard_s: 0.02
+  phase_window_cycles: 3.0
+  output_shape: [7, 7, 40]

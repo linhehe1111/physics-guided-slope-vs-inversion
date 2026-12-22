@@ -1,0 +1,33 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Research data and generated artifacts
+data/*
+!data/README.md
+checkpoints/*
+!checkpoints/README.md
+outputs/
+results*/
+*.pt
+*.pth
+*.ckpt
+test_predictions.npz
+*_predictions.npz
+*.tif
+*.tiff
+*.log
+
+# Field observations and derivatives are intentionally excluded
+*.sac
+*.SAC
+station_*.csv
+station_*.json
+*station_coordinates*.csv
+virtual_source_records_si.npz
+features_sanjiacun.npz
+six_band_qc_picks.npz
+
